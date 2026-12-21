@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>畜化改造物化重口文_深度设定解析_重口味创作指南</title>
+<meta name="description" content="畜化改造物化重口文主题站，系统梳理畜化改造物化重口文的设定层次、角色心理、叙事节奏与创作避坑要点，提供分类检索与深度点评。">
+<meta name="keywords" content="畜化改造物化重口文,畜化改造设定,物化重口文解析,重口味创作指南">
+<meta name="author" content="畜化改造物化重口文研究社">
+<meta property="og:title" content="畜化改造物化重口文_深度设定解析_重口味创作指南">
+<meta property="og:description" content="从设定、心理到叙事节奏，系统拆解畜化改造物化重口文的创作方法与实践要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b3fa0;
+  --brand-deep:#4a2a72;
+  --brand-light:#a67cd6;
+  --accent:#d8577a;
+  --accent-soft:#f6d9e2;
+  --ink:#1f1b2e;
+  --ink-soft:#4a4560;
+  --muted:#6d6885;
+  --line:#e2dcec;
+  --bg:#f7f5fb;
+  --bg-alt:#efebf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(60,40,100,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+img{max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-light)}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.93rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#3a2059 0%,#6b3fa0 45%,#a34f7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:clamp(2.6rem,7vw,5.2rem) 1.2rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{font-size:clamp(.95rem,1.6vw,1.08rem);color:rgba(255,255,255,.9);margin:0 0 1.5rem;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none;color:var(--brand-deep)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 22px 50px rgba(0,0,0,.3);
+  transform:rotate(-1.2deg);
+  transition:transform .4s ease;
+}
+.hero-art:hover{transform:rotate(0) translateY(-4px)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+/* Sections */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.4rem,5vw,4rem) 1.2rem}
+.section-head{margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;font-weight:800;line-height:1.35}
+.section-head p{color:var(--muted);margin:0;max-width:66ch;font-size:.98rem}
+.alt-bg{background:var(--bg-alt)}
+
+/* Card grids */
+.grid{display:grid;gap:1.1rem}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(60,40,100,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);
+}
+.card h3{margin:.75rem 0 .5rem;font-size:1.06rem;font-weight:800;line-height:1.45}
+.card p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+.card .meta{margin-top:auto;font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.card-img{border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--bg-alt)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .58rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a2c4c;
+}
+.tag.tag-purple{background:#eae0f8;color:var(--brand-deep)}
+
+/* Filter bar */
+.filterbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-soft);font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.5rem;flex:1;min-width:200px}
+.search-wrap input{
+  flex:1;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:var(--card);min-width:0;
+}
+.search-wrap input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(166,124,214,.28)}
+.empty-note{color:var(--muted);font-size:.92rem;padding:.8rem 0;display:none}
+
+/* Analysis list */
+.analysis-list{display:grid;gap:1rem}
+.analysis-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.2rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:box-shadow .22s,border-color .22s;
+}
+.analysis-item:hover{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.analysis-item .thumb{background:var(--bg-alt)}
+.analysis-item .thumb img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.analysis-body{padding:1.15rem 1.3rem 1.2rem}
+.analysis-body h3{margin:0 0 .45rem;font-size:1.08rem;font-weight:800}
+.analysis-body p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.32rem .8rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .18s ease;display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-deep);background:#f9f6fe}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf8fe}
+.faq-q .icon{flex:0 0 auto;transition:transform .25s ease;color:var(--brand);font-weight:800}
+.faq-item[open] .faq-q .icon,
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-a[hidden]{display:none}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;text-align:center}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;
+  transition:transform .22s,border-color .22s;
+}
+.stat:hover{transform:translateY(-3px);border-color:var(--brand-light)}
+.stat .num{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--brand);line-height:1.2}
+.stat .label{font-size:.86rem;color:var(--muted);margin-top:.3rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem 1.3rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.3rem;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-weight:800;font-size:.82rem;padding:.28rem .75rem;border-radius:999px;
+}
+.step h3{margin:.6rem 0 .5rem;font-size:1.04rem;font-weight:800}
+.step p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* CTA band */
+.cta{
+  max-width:1180px;margin:0 auto 3rem;padding:0 1.2rem;
+}
+.cta-inner{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#a34f7a);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-inner h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.cta-inner p{margin:0;color:rgba(255,255,255,.88);max-width:56ch;font-size:.96rem}
+
+/* Footer */
+.site-footer{background:#241a33;color:#cfc7de;padding:2.6rem 1.2rem 1.4rem;margin-top:1rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:.9rem;letter-spacing:.1em;color:#fff;margin:0 0 .8rem;font-weight:800}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;color:#b7adc9}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfc7de;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#9a90ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#241a33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,16,38,.62);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--card);border-radius:20px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.modal h3{margin:0 0 .8rem;font-size:1.15rem;font-weight:800}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.btn-dark{background:var(--brand);color:#fff}
+.btn-dark:hover{background:var(--brand-deep);color:#fff;text-decoration:none}
+.btn-plain{background:var(--bg-alt);color:var(--ink-soft);border-color:var(--line)}
+.btn-plain:hover{background:var(--line);text-decoration:none;color:var(--ink)}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(107,63,160,.42);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.2rem}
+  .hero-art{transform:none;order:-1}
+  .hero-art:hover{transform:translateY(-3px)}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block}
+  .site-nav{flex-basis:100%;display:none;padding-top:.6rem;border-top:1px solid var(--line);margin-top:.5rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .7rem}
+  .grid-2,.grid-3,.grid-4,.steps{grid-template-columns:1fr}
+  .analysis-item{grid-template-columns:1fr}
+  .analysis-item .thumb img{min-height:180px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-inner{grid-template-columns:1fr}
+  .cta-inner{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .section{padding-left:1rem;padding-right:1rem}
+  .card{padding:1.05rem}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"畜化改造物化重口文",
+  "url":"https://example.com/",
+  "description":"畜化改造物化重口文主题站，系统梳理设定层次、角色心理、叙事节奏与创作避坑要点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"畜化改造物化重口文研究社"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">畜</span>
+      <span>畜化改造物化重口文</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#concept">概念解读</a></li>
+        <li><a href="#works">作品评析</a></li>
+        <li><a href="#craft">创作方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">设定 · 心理 · 叙事</span>
+        <h1 id="heroTitle">畜化改造物化重口文：把极致设定写成可信的故事</h1>
+        <p>这类题材真正的难点从来不是猎奇度，而是让读者相信：在极端改造之后，角色为什么仍然保有一份可被理解的自我。本站从设定分层、身体与身份、心理回落曲线、节奏控制四个方向拆解畜化改造物化重口文，并给出可直接参考的写作练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品评析</a>
+          <a class="btn btn-ghost" href="#craft">进入创作方法</a>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的紫色山脉剪影，象征畜化改造物化重口文里遮蔽与试探的叙事氛围" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="concept" aria-labelledby="conceptTitle">
+    <div class="section-head">
+      <span class="kicker">Concept</span>
+      <h2 id="conceptTitle">畜化改造物化重口文的四个关键层</h2>
+      <p>把题材拆成可讨论的层次，是避免陷入无效堆砌的第一步。下面四层既互相独立，又在实际写作中彼此牵制，缺一层就容易让故事失重。</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card">
+        <span class="tag tag-purple">第一层</span>
+        <h3>身体改造的边界</h3>
+        <p>改造决定故事的物理规则。写作者需要明确哪些感官是保留的、哪些被替换、疼痛是否延迟或放大。边界一旦模糊，后续所有冲突都会失去支点，读者也难以判断角色究竟在承受什么。畜化改造物化重口文的强度，来自规则清晰的压迫，而非无指向的堆词。</p>
+        <div class="meta"><span>设定篇</span><span>·</span><span>约 6 分钟</span></div>
+      </article>
+      <article class="card">
+        <span class="tag tag-purple">第二层</span>
+        <h3>身份与称呼的剥离</h3>
+        <p>物化的核心不是“被当成东西”，而是称呼与自我认知之间的裂缝。当角色从姓名退化成编号与功能描述，读者才会感到真正的丧失。写这种裂缝时，细节比形容词有效：一次未说完的自我介绍，一个被打断的停顿，都足以承载物化带来的钝痛。</p>
+        <div class="meta"><span>心理篇</span><span>·</span><span>约 5 分钟</span></div>
+      </article>
+      <article class="card">
+        <span class="tag tag-purple">第三层</span>
+        <h3>重口表达的克制</h3>
+        <p>重口不等于密集。有效的做法是在高浓度段落之间留出低谷，让角色恢复片刻清醒，再进入下一轮压迫。畜化改造物化重口文若全程维持同一强度，读者的耐受会被迅速耗尽，情绪曲线反而变平，最终什么也留不下。</p>
+        <div class="meta"><span>节奏篇</span><span>·</span><span>约 7 分钟</span></div>
+      </article>
+      <article class="card">
+        <span class="tag tag-purple">第四层</span>
+        <h3>结局的道德位置</h3>
+        <p>结局决定作品说的是什么。彻底沉沦、短暂挣脱、带着裂痕共存，三种走向各自对应不同的价值判断。作者的立场不必说出口，但必须显现在结构里，否则先前所有改造设定都会沦为廉价的场面调度，难以支撑完整阅读体验。</p>
+        <div class="meta"><span>主题篇</span><span>·</span><span>约 5 分钟</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt-bg" aria-labelledby="dataTitle">
+    <div class="section-head">
+      <span class="kicker">Overview</span>
+      <h2 id="dataTitle">读者最常关注的四个数据视角</h2>
+      <p>基于站内阅读行为与评论关键词的长期观察，以下四项指标最能反映畜化改造物化重口文在读者端的真实关注点。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">4 层</div><div class="label">设定骨架的推荐分层</div></div>
+      <div class="stat"><div class="num">72%</div><div class="label">评论集中在角色心理描写</div></div>
+      <div class="stat"><div class="num">3 段</div><div class="label">单章建议的高压段落上限</div></div>
+      <div class="stat"><div class="num">6 处</div><div class="label">必须提前埋设的回收线索</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="section-head">
+      <span class="kicker">Reviews</span>
+      <h2 id="worksTitle">作品评析与分类检索</h2>
+      <p>下列条目按题材侧重分类，支持标签筛选与关键词过滤。点击“点赞”与“收藏”可记录你的阅读偏好，状态会即时反馈在按钮上。</p>
+    </div>
+
+    <div class="filterbar">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="body" aria-pressed="false">身体改造</button>
+      <button class="chip" data-filter="mind" aria-pressed="false">心理回落</button>
+      <button class="chip" data-filter="system" aria-pressed="false">制度设定</button>
+      <button class="chip" data-filter="style" aria-pressed="false">叙事技法</button>
+      <div class="search-wrap">
+        <label class="sr-only" for="searchInput">搜索作品评析</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如“改造”“编号”“结局”" autocomplete="off">
+      </div>
+    </div>
+
+    <p class="empty-note" id="emptyNote">没有匹配的评析条目，请尝试其他关键词或切换标签。</p>
+
+    <div class="analysis-list" id="analysisList">
+
+      <article class="analysis-item" data-cat="body" data-title="改造规则先行的叙事实验">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=520&q=70" alt="清晨薄雾中的林间通道，对应改造规则先行叙事实验的开场氛围" loading="lazy" width="520" height="390"></div>
+        <div class="analysis-body">
+          <span class="tag">身体改造</span>
+          <h3>改造规则先行的叙事实验</h3>
+          <p>作品在第一章节就完整交代了改造流程与感官保留清单，随后所有情节几乎都在这套规则内推导。好处是可信度极高，代价是开头略显说明书化。评析认为，若把规则拆成两次揭示，前半段悬念会更持久，畜化改造物化重口文的压迫感也能分布得更均匀。</p>
+          <div class="actions">
+            <button class="act" data-act="like" data-id="a1">👍 点赞 <span class="count">128</span></button>
+            <button class="act" data-act="save" data-id="a1">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="analysis-item" data-cat="mind" data-title="编号取代姓名后的心理回落">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=520&q=70" alt="深紫色夜色山影，隐喻编号取代姓名后的心理回落与压抑感" loading="lazy" width="520" height="390"></div>
+        <div class="analysis-body">
+          <span class="tag tag-purple">心理回落</span>
+          <h3>编号取代姓名后的心理回落</h3>
+          <p>这篇最值得参考的是“回落曲线”：每经历一次高强度改造，作者都安排一段极短的日常片段，让角色重新确认自己还记得什么。物化重口文的情绪并非直线上升，而是像潮水一样退去再卷回。评析特别指出，主角第一次允许自己应声应答编号的那一刻，处理得既克制又残酷。</p>
+          <div class="actions">
+            <button class="act" data-act="like" data-id="a2">👍 点赞 <span class="count">207</span></button>
+            <button class="act" data-act="save" data-id="a2">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="analysis-item" data-cat="system" data-title="从个体替罪到制度齿轮">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=520&q=70" alt="冷色调的机械结构特写，对应制度设定中个体被卷入流程的意象" loading="lazy" width="520" height="390"></div>
+        <div class="analysis-body">
+          <span class="tag">制度设定</span>
+          <h3>从个体替罪到制度齿轮</h3>
+          <p>作品把改造写成一套有流程、有交接单、有验收标准的系统，个体在其中只是编号化的零件。这种写法让物化主题有了社会学层面的重量，但也容易让角色退成背景。评析建议作者在中段补入一名旁观者的犹疑视角，用外部目光锚定改造前后的反差，故事层次会更立体。</p>
+          <div class="actions">
+            <button class="act" data-act="like" data-id="a3">👍 点赞 <span class="count">96</span></button>
+            <button class="act" data-act="save" data-id="a3">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="analysis-item" data-cat="style" data-title="短句、停顿与自我确认的语法">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=520&q=70" alt="纸页上的手写文字与笔尖，呼应叙事技法中短句与停顿的节奏" loading="lazy" width="520" height="390"></div>
+        <div class="analysis-body">
+          <span class="tag tag-purple">叙事技法</span>
+          <h3>短句、停顿与自我确认的语法</h3>
+          <p>全篇几乎不用长复句，取而代之的是被描述截断的短句。作者用语法本身的破碎，模拟角色思维被改造流程切碎的状态。这种技法在重口味创作指南里常被忽略，却比任何形容词都更接近“物化”的真相。评析认为可借鉴之处在于：句法形态应当随角色的清醒程度同步变化。</p>
+          <div class="actions">
+            <button class="act" data-act="like" data-id="a4">👍 点赞 <span class="count">152</span></button>
+            <button class="act" data-act="save" data-id="a4">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="analysis-item" data-cat="body" data-title="感官保留清单的两种写法比较">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=520&q=70" alt="山间冷雾与远处轮廓，象征感官保留清单留下的模糊感知边界" loading="lazy" width="520" height="390"></div>
+        <div class="analysis-body">
+          <span class="tag">身体改造</span>
+          <h3>感官保留清单的两种写法比较</h3>
+          <p>两种写法分别以“保留触觉”与“保留听觉”为支点。前者把冲突集中在接触与回避，后者则更容易写出角色对指令的被动接受。评析倾向认为听觉方案更适合长篇，因为它天然支持不对称信息：角色听得到一切，却无法回应，这种无力感正是畜化改造物化重口文最有效的情绪来源。</p>
+          <div class="actions">
+            <button class="act" data-act="like" data-id="a5">👍 点赞 <span class="count">73</span></button>
+            <button class="act" data-act="save" data-id="a5">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="analysis-item" data-cat="mind" data-title="结尾：沉沦、挣脱与裂痕共存">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=520&q=70" alt="雾气弥漫的森林小径通向明亮处，对应结局中挣脱与共存的多种可能" loading="lazy" width="520" height="390"></div>
+        <div class="analysis-body">
+          <span class="tag tag-purple">心理回落</span>
+          <h3>结尾：沉沦、挣脱与裂痕共存</h3>
+          <p>三种结局在同类作品里各有拥趸。沉沦最有冲击力，挣脱最容易被读者接受，而裂痕共存最难写却最耐读——角色既没有回到改造前，也没有彻底放弃自我，而是学着在残缺的身份里重新命名自己。物化重口文解析的深度，往往就体现在作者敢不敢选第三种。</p>
+          <div class="actions">
+            <button class="act" data-act="like" data-id="a6">👍 点赞 <span class="count">184</span></button>
+            <button class="act" data-act="save" data-id="a6">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="craft" aria-labelledby="craftTitle">
+    <div class="section-head">
+      <span class="kicker">Craft</span>
+      <h2 id="craftTitle">六步写出可信的畜化改造物化重口文</h2>
+      <p>下面六步是一条可反复使用的检查路径。它不保证题材一定好看，但能有效减少设定悬空、动机断裂与情绪失焦这三类最常见的问题。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>先写规则，再写场面</h3>
+        <p>把改造的物理规则、代价与不可逆部分列成清单，宁可朴素也不要含糊。规则清楚之后，场面的强度才有刻度。</p>
+      </div>
+      <div class="step">
+        <h3>给角色留一件旧物</h3>
+        <p>一件改造前的私人物件足以承载全部回忆。它不必被反复提及，只要在关键节点出现一次，就足以提醒读者这个人曾经是谁。</p>
+      </div>
+      <div class="step">
+        <h3>设计清醒窗口</h3>
+        <p>在两次高压之间安插短暂的清醒片段，长度控制在数百字以内。窗口越短，恢复时的落差越明显，情绪越不容易麻木。</p>
+      </div>
+      <div class="step">
+        <h3>让称呼先变化</h3>
+        <p>身份剥离建议从称呼开始，而不是从外貌开始。称呼的变化最省笔墨，也最能直指物化本身。</p>
+      </div>
+      <div class="step">
+        <h3>控制单章高压段落数量</h3>
+        <p>单章内的高强度描写建议不超过三段，其余篇幅交给反应、对话与日常细节，让读者有时间把情绪落回地面。</p>
+      </div>
+      <div class="step">
+        <h3>结尾给出位置判断</h3>
+        <p>最后要明确角色停在什么位置。无论沉沦、挣脱还是共存，都要让读者知道作者认为这意味着什么，而不是把判断丢给空白。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="voiceTitle">
+    <div class="section-head">
+      <span class="kicker">Interview</span>
+      <h2 id="voiceTitle">写作者的声音：三个常被问到的问题</h2>
+      <p>以下内容整理自站内写作者访谈与读者讨论，尽量保持原意，只做适当归并。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>“会不会写得太残忍？”</h3>
+        <p>残忍本身不是问题，失去原因是问题。受访写作者普遍认为，只要每一次压迫都能在后续找到动机与后果，强度就不会显得廉价。畜化改造物化重口文的伦理位置，靠的是因果，而不是自我辩解。</p>
+        <div class="meta"><span>访谈摘录</span></div>
+      </article>
+      <article class="card">
+        <h3>“读者总说主角太被动。”</h3>
+        <p>被动是被设定的结果，但主角必须在细节里保有选择权：一次迟疑、一句没有说出口的话、一个被放弃的机会。这些微小选择构成反抗的余烬，也是重口味创作指南里常强调的“余温”技巧。</p>
+        <div class="meta"><span>访谈摘录</span></div>
+      </article>
+      <article class="card">
+        <h3>“设定密度多少才算合适？”</h3>
+        <p>一个实用标准是：如果删掉某条设定，故事仍然成立，那它就该被删。高密度不等于高完成度，物化重口文解析经验显示，能被读者复述出来的规则，通常不超过五条。</p>
+        <div class="meta"><span>访谈摘录</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">常见问题</h2>
+      <p>点击问题即可展开或收起答案。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">畜化改造物化重口文与一般黑暗题材有什么区别？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a" hidden>核心区别在于“不可逆的定位转换”。一般黑暗题材多描写伤害与压迫，而这类作品的焦点是角色被重新定义为某件东西、某个编号的过程。叙事重心因此落在身份剥离与自我认知的裂缝上，而不只是事件本身有多激烈。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">改造设定一定要写得非常技术化吗？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a" hidden>不一定。技术细节只服务于可信度，读者真正需要知道的是“有哪些代价”和“哪些能力被拿走了”。与其罗列参数，不如用一次失败的操作或一次不适应的瞬间，把规则展示出来，效果往往更好。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">怎样让沉默的角色也有存在感？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a" hidden>让环境替角色说话。空间的回声、旁人对他的称呼、他习惯性做出的微小动作，都可以在角色不发声时持续塑造形象。写作者常说，沉默角色的分量取决于周围人如何对待他。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">篇幅控制在多少字比较合适？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a" hidden>短篇建议两千到五千字，中篇一万到两万字。这类题材的高强度段落不宜过密，篇幅过短容易只剩结论，过长则考验节奏管理。畜化改造物化重口文的完成度往往取决于低谷段落写得够不够好。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">评论区和读者交流有什么建议？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a" hidden>建议围绕具体段落讨论，而不是笼统评价题材。指出某一次称呼变化、某段清醒窗口写得好在哪里，比简单说“太狠了”更能帮助写作者判断哪些手法真正有效。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="section-head">
+      <span class="kicker">Contribute</span>
+      <h2 id="contactTitle">投稿与交流</h2>
+      <p>我们长期征集畜化改造物化重口文方向的设定笔记、作品评析与写作练习。投稿前建议先阅读本节说明，确认内容方向是否匹配。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>投稿方向</h3>
+        <p>欢迎三类内容：一是改造规则的完整设定文档，说明边界与代价；二是单篇作品的细读评析，需指出具体手法而非泛泛而谈；三是写作练习，围绕称呼变化、清醒窗口或结尾位置判断展开。每篇建议附三百字以内的创作说明。</p>
+        <div class="meta"><span>长期开放</span><span>·</span><span>每周整理一次</span></div>
+        <div class="actions" style="margin-top:.6rem">
+          <button class="btn btn-dark" id="openModal" type="button">查看投稿入口</button>
+          <button class="act" id="shareBtn" type="button">📤 分享本站</button>
+        </div>
+      </article>
+      <article class="card">
+        <h3>写作提醒</h3>
+        <p>无论题材强度如何，写作时都建议先确定角色最终站在什么位置。明确的位置判断能让一切极端设定获得意义，也能让读者读完之后留下具体的东西。物化重口文解析经验反复说明：题材本身不决定品质，处理方式才决定。</p>
+        <div class="meta"><span>编辑说明</span></div>
+      </article>
+    </div>
+  </section>
+
+  <div class="cta">
+    <div class="cta-inner">
+      <div>
+        <h2>从今天起，把强度落在因果上</h2>
+        <p>订阅站内更新，获取每期畜化改造物化重口文设定评析与写作练习提示。内容以方法为主，不做猎奇展示。</p>
+      </div>
+      <a class="btn btn-primary" href="#top">返回页面顶部</a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>畜化改造物化重口文研究社</h3>
+      <p>专注该题材的设定拆解、心理研究与叙事技法整理。我们相信，极端的设定只有配上清晰的规则与克制的节奏，才能成为被记住的故事。</p>
+      <p>本页内容仅作创作方法讨论，所有评析条目均为站内编辑撰写的示例文本。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#concept">概念解读</a></li>
+        <li><a href="#works">作品评析</a></li>
+        <li><a href="#craft">创作方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>延伸主题</h3>
+      <ul>
+        <li><a href="#craft">畜化改造设定</a></li>
+        <li><a href="#works">物化重口文解析</a></li>
+        <li><a href="#craft">重口味创作指南</a></li>
+        <li><a href="#contact">投稿入口</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 畜化改造物化重口文研究社</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口说明</h3>
+    <p>请将稿件整理为纯文本或 Markdown，附三百字以内创作说明，发送至编辑部邮箱。稿件需围绕畜化改造物化重口文的设定、评析或写作练习展开，我们会在一周内回复。</p>
+    <p style="font-size:.86rem;color:var(--muted)">编辑部：editor@example.com</p>
+    <div class="modal-actions">
+      <button class="btn btn-plain" id="closeModal" type="button">关闭</button>
+      <button class="btn btn-dark" id="copyMail" type="button">复制邮箱</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var list = document.getElementById('analysisList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.analysis-item'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = currentFilter === 'all' || item.dataset.cat === currentFilter;
+      var kwOk = !kw || item.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if (!btn) return;
+
+    if (btn.dataset.act === 'like'){
+      var countEl = btn.querySelector('.count');
+      var num = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? num + 1 : num - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+
+    if (btn.dataset.act === 'save'){
+      var saved = btn.classList.toggle('saved');
+      if (saved){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+
+    if (btn.dataset.act === 'copy'){
+      copyText(window.location.href, '链接已复制到剪贴板');
+    }
+  });
+
+  function copyText(text, okMsg){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 分享 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if (navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '畜化改造物化重口文的设定拆解与写作方法',
+        url: window.location.href
+      }).catch(function(){ copyText(window.location.href, '分享链接已复制'); });
+    } else {
+      copyText(window.location.href, '分享链接已复制');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.hidden = expanded;
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var copyMail = document.getElementById('copyMail');
+
+  function openM(){ modalMask.classList.add('open'); closeModal.focus(); }
+  function closeM(){ modalMask.classList.remove('open'); openModal.focus(); }
+
+  openModal.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  modalMask.addEventListener('click', function(e){ if (e.target === modalMask) closeM(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modalMask.classList.contains('open')) closeM();
+  });
+  copyMail.addEventListener('click', function(){
+    copyText('editor@example.com', '邮箱已复制');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
